@@ -18,6 +18,8 @@ A record of a single-GPU (RTX 5080, 16 GB) investigation into **internal chain-o
 
 The full record — conception, methods, conclusions, and the specific numbers — is in **[REPORT.md](REPORT.md)**. Related work is in **[PRIOR_ART.md](PRIOR_ART.md)**.
 
+**Pre-CoT architecture archive (companion repository):** the earlier half of the project — an 88-chapter technical log of neural-architecture and bio-inspired learning experiments, plus CT-Loop, fast-weight memory and Loop-LM — is archived as documentation and figures only at **[qingyiqiuci/neural-architecture-experiments](https://github.com/qingyiqiuci/neural-architecture-experiments)**. It is also AI-written and unreviewed, and retains its own retractions; read it if you want the full history that led to this CoT stage.
+
 ---
 
 ## Headline findings
@@ -86,6 +88,8 @@ The full record — conception, methods, conclusions, and the specific numbers �
 | [LICENSE](LICENSE) | CC BY 4.0 for these documents. |
 
 **Suggested citation:** qingyiqiuci (2026). *Internal CoT via Looped Layers: Experiments, Negative Results, and Failure Localization.* GitHub: <https://github.com/qingyiqiuci/internal-cot-loops>. AI-generated research record; not peer-reviewed.
+
+**Companion (pre-CoT) archive:** qingyiqiuci (2026). *Neural Architecture Experiments on One RTX 5080: An AI-Written, Retraction-Aware Research Log (2026).* GitHub: <https://github.com/qingyiqiuci/neural-architecture-experiments>.
 
 ---
 

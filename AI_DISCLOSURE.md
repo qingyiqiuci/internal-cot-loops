@@ -10,6 +10,7 @@
 ## What is in this repository
 
 - Documentation only: the overview (`README.md`), the full report (`REPORT.md`), prior-art notes (`PRIOR_ART.md`), this disclosure, citation metadata (`CITATION.cff`), and a licence (`LICENSE`). Internal working notes and audit files are kept outside this release tree and are not published.
+- A companion repository, [qingyiqiuci/neural-architecture-experiments](https://github.com/qingyiqiuci/neural-architecture-experiments), archives the pre-CoT half of the project (2026-09 → 2026-12-11: 88-chapter architecture log, CT-Loop, fast-weight memory, Loop-LM). It is likewise AI-written, documentation/figures only, unreviewed, and retraction-aware.
 - **No code, checkpoints, raw datasets, or raw experiment logs are included** in this release, by request. The experiments were run in a local working repository with scripts, adapters, per-item prediction files, and logs; those artifacts are not part of this public repo.
 - All numbers in `REPORT.md` were extracted by the AI from the local experiment outputs/reports. Where a number was superseded (e.g., an answer-parser bug or a FLOPs formula erratum), the final corrected value is reported and the correction is noted.
 
