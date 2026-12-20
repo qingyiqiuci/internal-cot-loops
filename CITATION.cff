@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these notes, please cite this repository. AI-generated research record; not peer-reviewed."
+title: "Internal CoT via Looped Layers: Experiments, Negative Results, and Failure Localization"
+type: report
+authors:
+  - family-names: "qingyiqiuci"
+    alias: "qingyiqiuci"
+    website: "https://github.com/qingyiqiuci"
+date-released: "2026-12-20"
+version: "1.0.0"
+repository-code: "https://github.com/qingyiqiuci/internal-cot-loops"
+url: "https://github.com/qingyiqiuci/internal-cot-loops"
+abstract: >-
+  An AI-written research record covering (i) cached scratchpad loops for internal chain-of-thought
+  on synthetic serial tasks, (ii) depth-allocation studies on real CoT data (MAWPS, GSM8K-short,
+  HotpotQA-2gold), (iii) middle-layer looping and entry-skip experiments on Qwen2.5-0.5B-Instruct
+  and Qwen3-0.6B, and (iv) failure-localization ablations showing that the observed failures are
+  fluent-but-wrong arithmetic in the chain, concentrated at result tokens, rather than output-readout
+  or format problems. Documentation only; no code or checkpoints.
+keywords:
+  - internal chain-of-thought
+  - looped transformers
+  - latent reasoning
+  - negative results
+  - failure localization
+  - AI-generated research
+license: "CC-BY-4.0"
